@@ -1,6 +1,6 @@
 
 ## Original Image
-![](https://github.com/donal-crotty/ComputerGraphicsAssignment/blob/master/Screenshot_20171009-092424.jpg)
+![](https://github.com/donal-crotty/ComputerGraphicsAssignment/blob/master/IMG-20171009-WA0000.jpg)
 
 ***
 
